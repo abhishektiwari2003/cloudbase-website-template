@@ -1,0 +1,413 @@
+<!-- Theme Name: CloudDash | Author: ThemeForge | Version: 1.2.0 | License: MIT -->
+<!-- A modern SaaS dashboard template built with clean HTML, CSS & JS -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CloudDash — SaaS Dashboard Template</title>
+    <meta name="description"
+        content="CloudDash is a clean, modern SaaS dashboard template. Free to use under MIT license.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Top Bar -->
+        <header class="top-bar">
+            <div class="logo">
+                <span class="logo-icon">🚀</span>
+                <span class="logo-text">CloudDash</span>
+            </div>
+            <div class="top-bar-center">
+                <div class="location-header">
+                    <span class="location-icon">📊</span>
+                    <span class="location-name">Your Dashboard</span>
+                </div>
+            </div>
+            <div class="search-section">
+                <div class="search-box">
+                    <input type="text" id="cityInput" placeholder="Search anything...">
+                    <button id="searchBtn">Search</button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Tab Bar & Navigation Pills -->
+        <div class="tab-nav-bar">
+            <div class="tab-nav-inner">
+                <div class="tab-switch">
+                    <button class="tab-switch-btn active" data-tab-target="overview" id="tabOverview">
+                        <span class="tab-icon">📈</span> Overview
+                    </button>
+                    <button class="tab-switch-btn" data-tab-target="analytics" id="tabAnalytics">
+                        <span class="tab-icon">📊</span> Analytics
+                    </button>
+                </div>
+                <div class="section-pills" id="sectionPills">
+                    <button class="section-pill active" data-scroll-to="heroCard">Home</button>
+                    <button class="section-pill" data-scroll-to="statsGrid">Stats</button>
+                    <button class="section-pill" data-scroll-to="activitySection">Activity</button>
+                    <button class="section-pill" data-scroll-to="teamSection">Team</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Hero Card -->
+            <div class="current-weather-card" id="heroCard" data-tab="overview">
+                <img class="hero-placeholder-img"
+                    src="https://placehold.co/1200x300/2563eb/ffffff?text=Your+Hero+Banner+Here"
+                    alt="Hero Banner Placeholder">
+                <div class="hero-overlay">
+                    <div class="main-temp">
+                        <span>Welcome Back</span>
+                    </div>
+                    <div class="weather-condition">Your Hero Headline Here</div>
+                    <div class="temp-range">
+                        <span class="temp-high">Discover powerful insights at a glance</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Stats Grid -->
+            <div class="stats-grid" id="statsGrid" data-tab="overview">
+                <div class="stat-card">
+                    <div class="stat-label">Revenue</div>
+                    <div class="stat-value">$48,352</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-label">Users</div>
+                    <div class="stat-value">12,847</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-label">Orders</div>
+                    <div class="stat-value">1,423</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-label">Growth</div>
+                    <div class="stat-value">+24.5%</div>
+                </div>
+            </div>
+
+            <!-- Recent Activity -->
+            <div class="forecast-card forecast-hourly" id="activitySection" data-tab="overview">
+                <div class="card-title">Recent Activity</div>
+                <div class="hourly-scroll">
+                    <div class="hourly-item">
+                        <div class="hour">09:00</div>
+                        <div class="hour-icon">📧</div>
+                        <div class="hour-temp">12 new</div>
+                        <div class="hour-precip">Emails</div>
+                    </div>
+                    <div class="hourly-item">
+                        <div class="hour">10:00</div>
+                        <div class="hour-icon">👤</div>
+                        <div class="hour-temp">5 new</div>
+                        <div class="hour-precip">Signups</div>
+                    </div>
+                    <div class="hourly-item">
+                        <div class="hour">11:00</div>
+                        <div class="hour-icon">🛒</div>
+                        <div class="hour-temp">8 new</div>
+                        <div class="hour-precip">Orders</div>
+                    </div>
+                    <div class="hourly-item">
+                        <div class="hour">12:00</div>
+                        <div class="hour-icon">💬</div>
+                        <div class="hour-temp">23 new</div>
+                        <div class="hour-precip">Messages</div>
+                    </div>
+                    <div class="hourly-item">
+                        <div class="hour">13:00</div>
+                        <div class="hour-icon">📊</div>
+                        <div class="hour-temp">3 new</div>
+                        <div class="hour-precip">Reports</div>
+                    </div>
+                    <div class="hourly-item">
+                        <div class="hour">14:00</div>
+                        <div class="hour-icon">🔔</div>
+                        <div class="hour-temp">7 new</div>
+                        <div class="hour-precip">Alerts</div>
+                    </div>
+                    <div class="hourly-item">
+                        <div class="hour">15:00</div>
+                        <div class="hour-icon">✅</div>
+                        <div class="hour-temp">15</div>
+                        <div class="hour-precip">Tasks Done</div>
+                    </div>
+                    <div class="hourly-item">
+                        <div class="hour">16:00</div>
+                        <div class="hour-icon">📈</div>
+                        <div class="hour-temp">+4.2%</div>
+                        <div class="hour-precip">Traffic</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Weekly Summary -->
+            <div class="forecast-card forecast-daily" data-tab="overview">
+                <div class="card-title">Weekly Summary</div>
+                <div class="daily-list">
+                    <div class="daily-item">
+                        <div class="daily-day">Monday</div>
+                        <div class="daily-icon">📈</div>
+                        <div class="daily-temp">$6,250</div>
+                        <div class="daily-precip">+12%</div>
+                    </div>
+                    <div class="daily-item">
+                        <div class="daily-day">Tuesday</div>
+                        <div class="daily-icon">📊</div>
+                        <div class="daily-temp">$7,100</div>
+                        <div class="daily-precip">+18%</div>
+                    </div>
+                    <div class="daily-item">
+                        <div class="daily-day">Wednesday</div>
+                        <div class="daily-icon">📉</div>
+                        <div class="daily-temp">$5,800</div>
+                        <div class="daily-precip">-3%</div>
+                    </div>
+                    <div class="daily-item">
+                        <div class="daily-day">Thursday</div>
+                        <div class="daily-icon">📈</div>
+                        <div class="daily-temp">$8,420</div>
+                        <div class="daily-precip">+28%</div>
+                    </div>
+                    <div class="daily-item">
+                        <div class="daily-day">Friday</div>
+                        <div class="daily-icon">📊</div>
+                        <div class="daily-temp">$7,650</div>
+                        <div class="daily-precip">+15%</div>
+                    </div>
+                    <div class="daily-item">
+                        <div class="daily-day">Saturday</div>
+                        <div class="daily-icon">📉</div>
+                        <div class="daily-temp">$4,200</div>
+                        <div class="daily-precip">-8%</div>
+                    </div>
+                    <div class="daily-item">
+                        <div class="daily-day">Sunday</div>
+                        <div class="daily-icon">📈</div>
+                        <div class="daily-temp">$3,100</div>
+                        <div class="daily-precip">+5%</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Analytics Cards Section -->
+            <div class="analytics-section" data-tab="overview">
+                <div class="analytics-card">
+                    <div class="analytics-header">
+                        <div class="analytics-icon-large">🎯</div>
+                        <h3 class="analytics-title">Performance</h3>
+                    </div>
+                    <div class="analytics-status-row">
+                        <div class="status-badge-large status-good">Excellent</div>
+                        <p class="status-desc">All systems are running smoothly.</p>
+                    </div>
+                </div>
+
+                <div class="analytics-card">
+                    <div class="analytics-header">
+                        <h3 class="analytics-title">Engagement</h3>
+                    </div>
+                    <div class="aqi-display-compact">
+                        <span class="aqi-status-text">High</span>
+                        <span class="aqi-value-compact">(87%)</span>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar-fill" style="width: 87%; background: #2563eb;"></div>
+                    </div>
+                </div>
+
+                <div class="analytics-card">
+                    <div class="analytics-header">
+                        <h3 class="analytics-title">Conversions</h3>
+                    </div>
+                    <div class="pollen-list">
+                        <div class="pollen-item">
+                            <span class="pollen-icon">🌐</span>
+                            <span class="pollen-name">Website</span>
+                            <span class="pollen-level">4.2%</span>
+                        </div>
+                        <div class="pollen-item">
+                            <span class="pollen-icon">📱</span>
+                            <span class="pollen-name">Mobile App</span>
+                            <span class="pollen-level">6.8%</span>
+                        </div>
+                        <div class="pollen-item">
+                            <span class="pollen-icon">📧</span>
+                            <span class="pollen-name">Email</span>
+                            <span class="pollen-level">12.1%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonials Section -->
+            <div class="carousel-section" data-tab="overview">
+                <div class="carousel-container" id="teamSection">
+                    <div class="card-title">What Our Clients Say</div>
+                    <div class="testimonial-grid">
+                        <div class="testimonial-card">
+                            <img src="https://placehold.co/80x80/e2e8f0/64748b?text=JD" alt="John Doe"
+                                class="testimonial-avatar">
+                            <p class="testimonial-quote">"This dashboard template completely transformed how we track
+                                our KPIs. Clean design and incredibly easy to customize."</p>
+                            <div class="testimonial-author">John Doe</div>
+                            <div class="testimonial-role">CEO, TechStartup Inc.</div>
+                        </div>
+                        <div class="testimonial-card">
+                            <img src="https://placehold.co/80x80/e2e8f0/64748b?text=JS" alt="Jane Smith"
+                                class="testimonial-avatar">
+                            <p class="testimonial-quote">"We evaluated dozens of templates before choosing CloudDash.
+                                The responsive layout and clean code made it a no-brainer."</p>
+                            <div class="testimonial-author">Jane Smith</div>
+                            <div class="testimonial-role">CTO, DataFlow Corp.</div>
+                        </div>
+                        <div class="testimonial-card">
+                            <img src="https://placehold.co/80x80/e2e8f0/64748b?text=MJ" alt="Mike Johnson"
+                                class="testimonial-avatar">
+                            <p class="testimonial-quote">"Great template for rapid prototyping. We had our internal tool
+                                looking professional in under a day."</p>
+                            <div class="testimonial-author">Mike Johnson</div>
+                            <div class="testimonial-role">Product Manager, ScaleUp Co.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Details Grid -->
+            <div class="details-grid" data-tab="overview">
+                <div class="detail-card">
+                    <div class="detail-icon">⚡</div>
+                    <div class="detail-title">Server Load</div>
+                    <div class="detail-desc">Current utilization</div>
+                    <div class="detail-value-large">23%</div>
+                </div>
+                <div class="detail-card">
+                    <div class="detail-icon">✅</div>
+                    <div class="detail-title">Uptime</div>
+                    <div class="detail-desc">Last 30 days</div>
+                    <div class="detail-value-large">99.9%</div>
+                </div>
+                <div class="detail-card">
+                    <div class="detail-icon">🔄</div>
+                    <div class="detail-title">Latency</div>
+                    <div class="detail-desc">Average response time</div>
+                    <div class="detail-value-large">42ms</div>
+                </div>
+                <div class="detail-card">
+                    <div class="detail-icon">💾</div>
+                    <div class="detail-title">Storage</div>
+                    <div class="detail-desc">Used of 500GB plan</div>
+                    <div class="detail-value-large">142GB</div>
+                </div>
+            </div>
+
+            <!-- Quick Stats Card (replaces Sun Path) -->
+            <div class="sun-path-card" data-tab="overview">
+                <div class="card-title">Quick Stats</div>
+                <div class="sun-times-row">
+                    <div class="sun-time-block">
+                        <div class="sun-label">Active Users</div>
+                        <div class="sun-time">3,482</div>
+                    </div>
+                    <div class="sun-time-block">
+                        <div class="sun-label">Sessions Today</div>
+                        <div class="sun-time">8,291</div>
+                    </div>
+                </div>
+                <div class="day-length-info">
+                    <span class="day-length-label">Avg. Session Duration</span>
+                    <span class="day-length-value">4m 32s</span>
+                </div>
+            </div>
+
+            <!-- Reports Overview (Analytics tab) -->
+            <div class="aqi-card-main" id="reportsSection" data-tab="analytics">
+                <div class="aqi-card-header">
+                    <h2 class="card-title">Reports Overview</h2>
+                    <span class="aqi-last-updated">Last Updated: March 7, 2026</span>
+                </div>
+
+                <div class="aqi-display-main">
+                    <div class="aqi-live-badge">Live Data</div>
+                    <div class="aqi-number">94</div>
+                    <span class="aqi-scale-label">Overall Score</span>
+                    <div class="aqi-label">Excellent Performance</div>
+                </div>
+
+                <h3 class="aqi-section-title">Key Metrics</h3>
+                <div class="pollutants-grid">
+                    <div class="pollutant-item">
+                        <span class="pollutant-icon">📊</span>
+                        <span class="pollutant-label">Conversion Rate</span>
+                        <span class="pollutant-value">4.2%</span>
+                    </div>
+                    <div class="pollutant-item">
+                        <span class="pollutant-icon">👥</span>
+                        <span class="pollutant-label">New Users</span>
+                        <span class="pollutant-value">1,247</span>
+                    </div>
+                    <div class="pollutant-item">
+                        <span class="pollutant-icon">💰</span>
+                        <span class="pollutant-label">Avg. Order Value</span>
+                        <span class="pollutant-value">$67.50</span>
+                    </div>
+                    <div class="pollutant-item">
+                        <span class="pollutant-icon">🔄</span>
+                        <span class="pollutant-label">Bounce Rate</span>
+                        <span class="pollutant-value">32.1%</span>
+                    </div>
+                    <div class="pollutant-item">
+                        <span class="pollutant-icon">⏱️</span>
+                        <span class="pollutant-label">Page Load Time</span>
+                        <span class="pollutant-value">1.2s</span>
+                    </div>
+                    <div class="pollutant-item">
+                        <span class="pollutant-icon">⭐</span>
+                        <span class="pollutant-label">Satisfaction</span>
+                        <span class="pollutant-value">4.8/5.0</span>
+                    </div>
+                </div>
+
+                <div class="aqi-solutions">
+                    <h3 class="aqi-section-title">Recommended Actions</h3>
+                    <div class="solutions-grid">
+                        <div class="solution-item">
+                            <span class="solution-name">Optimize SEO</span>
+                            <span class="solution-action">Recommended</span>
+                        </div>
+                        <div class="solution-item">
+                            <span class="solution-name">A/B Testing</span>
+                            <span class="solution-action">In Progress</span>
+                        </div>
+                        <div class="solution-item">
+                            <span class="solution-name">Email Campaign</span>
+                            <span class="solution-action">Scheduled</span>
+                        </div>
+                        <div class="solution-item">
+                            <span class="solution-name">Social Ads</span>
+                            <span class="solution-action">Review</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <footer class="template-footer" data-tab="overview">
+                <p>&copy; 2026 CloudDash Template by ThemeForge. All rights reserved.</p>
+            </footer>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
